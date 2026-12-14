@@ -1,6 +1,0 @@
-[package]
-name = "marmalade-server"
-version.workspace = true
-edition.workspace = true
-
-[dependencies]
