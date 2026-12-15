@@ -1,1 +1,3 @@
 /target
+fenniku*.toml
+!fenniku.toml
