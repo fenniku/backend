@@ -15,6 +15,7 @@ async fn main() -> Result<(), Box<dyn Error>> {
         .init();
 
     let settings = fenniku_config::load()?;
+    let _database = fenniku_database::Database::connect(&settings.database).await?;
 
     let listener = TcpListener::bind(&settings.services.juniper.address).await?;
 

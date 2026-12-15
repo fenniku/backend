@@ -4,7 +4,7 @@ use config::{Config, ConfigError, Environment, File, FileFormat};
 
 mod settings;
 
-pub use settings::{Juniper, Services, Settings};
+pub use settings::{Database, Juniper, Services, Settings};
 
 const BASE_CONFIG_FILE: &str = "fenniku.toml";
 const ENVIRONMENT_VARIABLE: &str = "FENNIKU_ENVIRONMENT";

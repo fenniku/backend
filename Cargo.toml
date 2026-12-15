@@ -12,11 +12,17 @@ edition = "2024"
 
 [workspace.dependencies]
 fenniku-config = { path = "crates/config" }
+fenniku_database = { path = "crates/database" }
+fenniku_models = { path = "crates/models" }
 #
 axum = "0.8"
+chrono = { version = "0.4", features = ["serde"] }
 config = "0.15"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "postgres", "migrate", "macros", "uuid", "chrono"] }
+thiserror = "2"
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["serde", "v4"] }
