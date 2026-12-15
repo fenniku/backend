@@ -1,5 +1,5 @@
 [package]
-name = "fenniku-config"
+name = "fenniku_config"
 version.workspace = true
 license.workspace = true
 edition.workspace = true
