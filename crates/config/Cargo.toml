@@ -1,0 +1,9 @@
+[package]
+name = "fenniku-config"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+
+[dependencies]
+config.workspace = true
+serde.workspace = true

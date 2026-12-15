@@ -5,6 +5,8 @@ license.workspace = true
 edition.workspace = true
 
 [dependencies]
+fenniku-config.workspace = true
+#
 axum.workspace = true
 serde_json.workspace = true
 tokio.workspace = true

@@ -14,7 +14,9 @@ async fn main() -> Result<(), Box<dyn Error>> {
         )
         .init();
 
-    let listener = TcpListener::bind("127.0.0.1:5178").await?;
+    let settings = fenniku_config::load()?;
+
+    let listener = TcpListener::bind(&settings.services.juniper.address).await?;
 
     info!(
         address = %listener.local_addr()?,
