@@ -1,6 +1,8 @@
 use std::sync::LazyLock;
 
-use config::{Config, ConfigError, Environment, File, FileFormat};
+use config::{Config, Environment, File, FileFormat};
+
+pub use config::ConfigError;
 
 mod settings;
 

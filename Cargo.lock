@@ -447,6 +447,9 @@ dependencies = [
 name = "fenniku_core"
 version = "0.1.0"
 dependencies = [
+ "fenniku_config",
+ "fenniku_database",
+ "thiserror",
  "tokio",
  "tracing",
  "tracing-subscriber",

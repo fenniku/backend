@@ -6,6 +6,10 @@ edition.workspace = true
 publish = false
 
 [dependencies]
+fenniku_config.workspace = true
+fenniku_database.workspace = true
+#
+thiserror.workspace = true
 tokio.workspace = true
 tracing.workspace = true
 tracing-subscriber.workspace = true
