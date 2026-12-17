@@ -436,7 +436,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "fenniku-config"
+name = "fenniku_config"
 version = "0.1.0"
 dependencies = [
  "config",
@@ -448,7 +448,7 @@ name = "fenniku_database"
 version = "0.1.0"
 dependencies = [
  "chrono",
- "fenniku-config",
+ "fenniku_config",
  "fenniku_models",
  "sqlx",
  "thiserror",
@@ -909,7 +909,7 @@ name = "juniper"
 version = "0.1.0"
 dependencies = [
  "axum",
- "fenniku-config",
+ "fenniku_config",
  "fenniku_database",
  "serde_json",
  "tokio",

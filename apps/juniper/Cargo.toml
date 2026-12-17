@@ -5,7 +5,7 @@ license.workspace = true
 edition.workspace = true
 
 [dependencies]
-fenniku-config.workspace = true
+fenniku_config.workspace = true
 fenniku_database.workspace = true
 #
 axum.workspace = true

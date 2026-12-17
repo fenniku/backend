@@ -11,7 +11,7 @@ license = "MIT OR Apache-2.0"
 edition = "2024"
 
 [workspace.dependencies]
-fenniku-config = { path = "crates/config" }
+fenniku_config = { path = "crates/config" }
 fenniku_database = { path = "crates/database" }
 fenniku_models = { path = "crates/models" }
 #
