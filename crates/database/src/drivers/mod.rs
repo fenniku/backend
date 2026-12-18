@@ -2,6 +2,11 @@ use fenniku_config::Database as DatabaseSettings;
 use sqlx::postgres::{PgPool, PgPoolOptions};
 
 use crate::DatabaseError;
+use crate::operations::Operations;
+
+mod transaction;
+
+pub use transaction::DatabaseTransaction;
 
 #[derive(Debug, Clone)]
 pub struct Database {
@@ -24,6 +29,14 @@ impl Database {
     async fn migrate(&self) -> Result<(), DatabaseError> {
         sqlx::migrate!("./migrations").run(&self.pool).await?;
         Ok(())
+    }
+
+    pub fn operations(&self) -> Operations<'_> {
+        Operations::new(self)
+    }
+
+    pub async fn begin(&self) -> Result<DatabaseTransaction<'_>, DatabaseError> {
+        Ok(DatabaseTransaction::new(self.pool.begin().await?))
     }
 
     pub(crate) fn pool(&self) -> &PgPool {

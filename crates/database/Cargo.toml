@@ -11,4 +11,4 @@ fenniku_models.workspace = true
 chrono.workspace = true
 sqlx.workspace = true
 thiserror.workspace = true
-uuid.workspace = true
+ulid.workspace = true

@@ -1,3 +1,5 @@
-pub mod example;
+pub mod credentials;
+pub mod users;
 
-pub use example::{Example, NewExample};
+pub use credentials::{Credential, CredentialData, CredentialType, NewCredential};
+pub use users::{NewUser, User};

@@ -1,6 +1,9 @@
 mod drivers;
-mod error;
-mod models;
+mod entities;
+pub mod operations;
 
-pub use drivers::Database;
+mod error;
+
+pub use drivers::{Database, DatabaseTransaction};
 pub use error::DatabaseError;
+pub use operations::{Operations, TransactionOperations};
